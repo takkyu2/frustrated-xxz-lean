@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Néel Order and the First-Order Anisotropy Transition in the Square-Lattice Spin-1/2 J1-J2 XXZ Model (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/frustrated-xxz-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - quantum spin systems
+  - square lattice
+  - J1-J2 model
+  - XXZ model
+  - frustrated antiferromagnet
+  - Néel order
+  - reflection positivity
+  - Gaussian domination
+  - anisotropy transition

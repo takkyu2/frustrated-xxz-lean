@@ -1,0 +1,55 @@
+module
+
+import Solution
+
+#print axioms J1J2.finite_gaussian
+#print axioms J1J2.box_limit
+#print axioms J1J2.bragg_stability
+#print axioms J1J2.zero_x
+#print axioms J1J2.strong_axis
+#print axioms J1J2.envelope
+#print axioms J1J2.endpoints
+#print axioms J1J2.cusp_transfer
+#print axioms J1J2.local_transfer
+#print axioms J1J2.finite_unique
+#print axioms J1J2.periodic_exists
+#print axioms J1J2.periodic_ground
+#print axioms J1J2.periodic_outer
+#print axioms J1J2.easy_plane
+#print axioms J1J2.periodic_easy_plane
+#print axioms J1J2.magnetization_limit
+#print axioms J1J2.uniform_boxes
+#print axioms J1J2.strip_bound
+#print axioms J1J2.xy_order
+#print axioms J1J2.periodic_xy_order
+#print axioms J1J2.uniform_xy_boxes
+#print axioms J1J2.continuous_region
+#print axioms J1J2.knots
+#print axioms J1J2.inclusion
+#print axioms J1J2.region_order
+#print axioms J1J2.periodic_region
+#print axioms J1J2.full_G
+#print axioms J1J2.uniform_region
+#print axioms J1J2.torus_liminf
+#print axioms J1J2.xy_tip
+#print axioms J1J2.isotropic_floor
+#print axioms J1J2.anisotropy_jump
+#print axioms J1J2.transition
+#print axioms J1J2.aligned_gap
+#print axioms J1J2.rate_limits
+#print axioms J1J2.selection
+#print axioms J1J2.smooth_boxes
+#print axioms J1J2.slope_separation
+#print axioms J1J2.uniform_transition
+#print axioms J1J2.explicit_jump
+#print axioms J1J2.quantitative_transition
+#print axioms J1J2.matrix_energy
+#print axioms J1J2.ground_spectrum
+#print axioms J1J2.spectral_limit
+#print axioms J1J2.spectral_slopes
+#print axioms J1J2.slope_criterion
+#print axioms J1J2.surface_error
+#print axioms J1J2.resolved_gap
+#print axioms J1J2.scaling_witness
+#print axioms J1J2.slope_limits
+#print axioms J1J2.three_limits

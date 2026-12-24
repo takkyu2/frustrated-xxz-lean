@@ -1,0 +1,817 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Néel Order and the First-Order Anisotropy Transition in the Square-Lattice Spin-1/2 J₁–J₂ XXZ Model",
+    "description": "For the zero-temperature, zero-field spin-1/2 J₁–J₂ XXZ antiferromagnet on the two-dimensional square lattice (J₁ = 1, g = J₂/J₁, anisotropy η ≥ 0), a positive interval of diagonal couplings 0 ≤ g ≤ c supports distinct left and right derivatives of the infinite-volume ground-state energy density e(g, η) with respect to η at the isotropic point η = 1. The one-sided derivative jump satisfies ∂⁻_η e(g, 1) − ∂⁺_η e(g, 1) ≥ 2⁻¹⁵¹⁴⁵ uniformly on 0 ≤ g ≤ c, and ≥ 2⁻¹⁵¹⁴⁴ at g = 0. A single coupling interval 0 ≤ g ≤ c covers all anisotropies η ≥ 0 simultaneously: for every translation-invariant energy-density minimizer, bX + bY ≥ 1/2000 for 0 ≤ η < 1, bX + bY + bZ ≥ 1/2000 at η = 1, and bZ ≥ 1/4000 for η > 1. Across the explicit easy-plane region 0 ≤ η ≤ 19/25 and 0 ≤ g ≤ U(η) (where U is a continuous concave piecewise-affine envelope containing the ten-knot piecewise-linear boundary G(η) from G(0) = 61/200 to G(19/25) = 1/500), every translation-invariant minimizer satisfies bX + bY ≥ 2/5000 and every local limit of even periodic torus ground vectors satisfies bX = bY ≥ 1/5000, with a region-uniform finite-volume size threshold. These transverse bounds also hold on the XY rectangle 0 ≤ η ≤ 1/2000 and 0 ≤ g ≤ 61/200. On every even torus, the physical spin Hamiltonian matrix is Hermitian and its least eigenvalue density converges to e(g, η). At η = 1 and 0 ≤ g < 1/2, finite-volume anisotropy derivatives equal e_m(g, 1)/3 and converge to e(g, 1)/3, whereas for any real g the thermodynamic one-sided derivative jump equals the maximum difference of longitudinal bond energies among translation-invariant isotropic minimizers. In the scaling regime d → 0 and m d → ∞ at fixed 0 ≤ g < 1/2, finite-volume secant slopes and ground-state longitudinal bond energies recover the thermodynamic left and right derivatives at η = 1. When g → 0 simultaneously at any rate, the finite-volume squared staggered spin averages at η = 1 − d, 1, 1 + d converge to (R/2, R/2, 0), (R/3, R/3, R/3), and (0, 0, R), respectively, where R is the unfrustrated isotropic Bragg sum. Unconditionally, R ≥ 81/10000.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Néel Order and the First-Order Anisotropy Transition in the Square-Lattice Spin-1/2 J₁–J₂ XXZ Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained Lean 4.36.0 formalization establishing reflection positivity and simultaneous transverse/longitudinal Gaussian domination for 0 ≤ g ≤ 1/2, explicit easy-plane Néel order regions via kernel-checked integer Gram and reflected-strip certificates, spectral and variational characterizations of anisotropy one-sided derivatives at η = 1, quantitative derivative-jump lower bounds, and joint finite-volume scaling limits."
+    },
+    {
+      "title": "Phase transitions in quantum spin systems with isotropic and nonisotropic interactions",
+      "authors": [
+        "Freeman J. Dyson",
+        "Elliott H. Lieb",
+        "Barry Simon"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01106729",
+      "location": "Journal of Statistical Physics 18 (1978), 335–383",
+      "note": "Foundational reflection-positivity and infrared-bound framework for quantum lattice spin systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The XY model has long-range order for all spins and all dimensions greater than one",
+      "authors": [
+        "Tom Kennedy",
+        "Elliott H. Lieb",
+        "B. Sriram Shastry"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.61.2582",
+      "location": "Physical Review Letters 61 (1988), 2582–2584",
+      "note": "Historical proof of ground-state long-range order in the two-dimensional spin-1/2 XY model. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Existence of long-range order in the XXZ model",
+      "authors": [
+        "Kenn Kubo",
+        "Tatsuya Kishi"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.61.2585",
+      "location": "Physical Review Letters 61 (1988), 2585–2587",
+      "note": "Historical proof of ground-state long-range order in the two-dimensional spin-1/2 XXZ model away from isotropy. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Ground State Properties of a Fully Frustrated Quantum Spin System",
+      "authors": [
+        "Elliott H. Lieb",
+        "Peter Schupp"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.83.5362",
+      "location": "Physical Review Letters 83 (1999), 5362–5365",
+      "note": "Reflection positivity across lines of sites on frustrated lattices. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Some properties of frustrated spin systems: extensions and applications of Lieb-Schupp approach",
+      "authors": [
+        "Jacek Wojtkiewicz"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1140/epjb/e2005-00150-3",
+      "location": "European Physical Journal B 44 (2005), 501–507",
+      "note": "Application of Lieb–Schupp reflection positivity to the isotropic J₁–J₂ Heisenberg model for J₂/J₁ ≤ 1/2. No theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/square-xxz-lean/tree/6aba3acc6e205d384d44f62d09d2c8766e296099",
+      "relationship": "builds-on",
+      "note": "Companion Apache-2.0 formalization of the unfrustrated square-lattice spin-1/2 XXZ model (Zenodo: https://doi.org/10.5281/zenodo.25539691). Selected handwritten XY/ and XXZ/ modules are included as Lean sources, and the large assemblies also draw verified cluster certificates from the companion archive square_xxz_generated_d09fa2c7a.tar.zst. The extension to frustrating diagonal exchange J₂ is proved in this repository."
+    },
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo: https://doi.org/10.5281/zenodo.25576090) from which the separate-environment interface diagnostic scripts/Interface.lean was adapted."
+    }
+  ],
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, integer certificate generators, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the physical J₁–J₂ XXZ model, target theorems, analytical proof ingredients, upstream unfrustrated XXZ library, and verification constraints (zero sorry in proofs, standard three axioms only, and kernel-checked rational/integer certificates)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "For the zero-temperature, zero-field spin-1/2 J₁–J₂ XXZ antiferromagnet on the two-dimensional square lattice (J₁ = 1, g = J₂/J₁, anisotropy η ≥ 0), a positive interval of diagonal couplings 0 ≤ g ≤ c supports distinct left and right derivatives of the infinite-volume ground-state energy density e(g, η) with respect to η at the isotropic point η = 1. The one-sided derivative jump satisfies ∂⁻_η e(g, 1) − ∂⁺_η e(g, 1) ≥ 2⁻¹⁵¹⁴⁵ uniformly on 0 ≤ g ≤ c, and ≥ 2⁻¹⁵¹⁴⁴ at g = 0. A single coupling interval 0 ≤ g ≤ c covers all anisotropies η ≥ 0 simultaneously: for every translation-invariant energy-density minimizer, bX + bY ≥ 1/2000 for 0 ≤ η < 1, bX + bY + bZ ≥ 1/2000 at η = 1, and bZ ≥ 1/4000 for η > 1. Across the explicit easy-plane region 0 ≤ η ≤ 19/25 and 0 ≤ g ≤ U(η) (where U is a continuous concave piecewise-affine envelope containing the ten-knot piecewise-linear boundary G(η) from G(0) = 61/200 to G(19/25) = 1/500), every translation-invariant minimizer satisfies bX + bY ≥ 2/5000 and every local limit of even periodic torus ground vectors satisfies bX = bY ≥ 1/5000, with a region-uniform finite-volume size threshold. These transverse bounds also hold on the XY rectangle 0 ≤ η ≤ 1/2000 and 0 ≤ g ≤ 61/200. On every even torus, the physical spin Hamiltonian matrix is Hermitian and its least eigenvalue density converges to e(g, η). At η = 1 and 0 ≤ g < 1/2, finite-volume anisotropy derivatives equal e_m(g, 1)/3 and converge to e(g, 1)/3, whereas for any real g the thermodynamic one-sided derivative jump equals the maximum difference of longitudinal bond energies among translation-invariant isotropic minimizers. In the scaling regime d → 0 and m d → ∞ at fixed 0 ≤ g < 1/2, finite-volume secant slopes and ground-state longitudinal bond energies recover the thermodynamic left and right derivatives at η = 1. When g → 0 simultaneously at any rate, the finite-volume squared staggered spin averages at η = 1 − d, 1, 1 + d converge to (R/2, R/2, 0), (R/3, R/3, R/3), and (0, 0, R), respectively, where R is the unfrustrated isotropic Bragg sum. Unconditionally, R ≥ 81/10000. The positive coupling radius c for the anisotropy cusp and uniform persistence is existential rather than numerically optimized, and no vanishing of the complementary Bragg components is asserted at fixed positive g. The explicit coupling bound g ≤ 61/200 applies across the XY rectangle 0 ≤ η ≤ 1/2000 (not near η = 1), and equality of the individual transverse weights bX = bY is proved for periodic limits rather than arbitrary translation-invariant minimizers.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "J1J2.finite_gaussian",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.box_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.bragg_stability",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.zero_x",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.strong_axis",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.envelope",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.endpoints",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.cusp_transfer",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.local_transfer",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.finite_unique",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_exists",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_ground",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_outer",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.easy_plane",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_easy_plane",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.magnetization_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.uniform_boxes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.strip_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.xy_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_xy_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.uniform_xy_boxes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.continuous_region",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.knots",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.inclusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.region_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.periodic_region",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.full_G",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.uniform_region",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.torus_liminf",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.xy_tip",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.isotropic_floor",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.anisotropy_jump",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.transition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.aligned_gap",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.rate_limits",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.selection",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.smooth_boxes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.slope_separation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.uniform_transition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.explicit_jump",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.quantitative_transition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.matrix_energy",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.ground_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.spectral_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.spectral_slopes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.slope_criterion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.surface_error",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.resolved_gap",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.scaling_witness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.slope_limits",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "J1J2.three_limits",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Finite periodic tori have side length m = L + 3 (even and at least 4 wherever bipartite reflection positivity is used). Both nearest-neighbor and diagonal bonds carry the isotropic-form interaction S^x S^x + S^y S^y + η S^z S^z with physical spin normalization S = σ/2 and J₁ = 1. The auxiliary gauged energy applies a π rotation around the z axis on one sublattice (flipping only the nearest-neighbor transverse sign), while physical, torusEnergy, and hamiltonian use the original unrotated spin axes. The positive coupling radius c for the anisotropy cusp and uniform persistence is existential rather than numerically optimized, and no vanishing of the complementary Bragg components is asserted at fixed positive g. The explicit coupling bound g ≤ 61/200 applies across the XY rectangle 0 ≤ η ≤ 1/2000 (not near η = 1), and equality of the individual transverse weights bX = bY is proved for periodic limits rather than arbitrary translation-invariant minimizers."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Automated checks cover the independent specification boundary, model definition equality, declaration-level axiom closure, and source integrity. These checks constitute a local self-assessment and do not claim independent peer review or external registry acceptance."
+  },
+  "alignment": {
+    "targets": [
+      "J1J2.finite_gaussian",
+      "J1J2.box_limit",
+      "J1J2.bragg_stability",
+      "J1J2.zero_x",
+      "J1J2.strong_axis",
+      "J1J2.envelope",
+      "J1J2.endpoints",
+      "J1J2.cusp_transfer",
+      "J1J2.local_transfer",
+      "J1J2.finite_unique",
+      "J1J2.periodic_exists",
+      "J1J2.periodic_ground",
+      "J1J2.periodic_outer",
+      "J1J2.easy_plane",
+      "J1J2.periodic_easy_plane",
+      "J1J2.magnetization_limit",
+      "J1J2.uniform_boxes",
+      "J1J2.strip_bound",
+      "J1J2.xy_order",
+      "J1J2.periodic_xy_order",
+      "J1J2.uniform_xy_boxes",
+      "J1J2.continuous_region",
+      "J1J2.knots",
+      "J1J2.inclusion",
+      "J1J2.region_order",
+      "J1J2.periodic_region",
+      "J1J2.full_G",
+      "J1J2.uniform_region",
+      "J1J2.torus_liminf",
+      "J1J2.xy_tip",
+      "J1J2.isotropic_floor",
+      "J1J2.anisotropy_jump",
+      "J1J2.transition",
+      "J1J2.aligned_gap",
+      "J1J2.rate_limits",
+      "J1J2.selection",
+      "J1J2.smooth_boxes",
+      "J1J2.slope_separation",
+      "J1J2.uniform_transition",
+      "J1J2.explicit_jump",
+      "J1J2.quantitative_transition",
+      "J1J2.matrix_energy",
+      "J1J2.ground_spectrum",
+      "J1J2.spectral_limit",
+      "J1J2.spectral_slopes",
+      "J1J2.slope_criterion",
+      "J1J2.surface_error",
+      "J1J2.resolved_gap",
+      "J1J2.scaling_witness",
+      "J1J2.slope_limits",
+      "J1J2.three_limits"
+    ]
+  },
+  "acknowledgements": "Lean 4, Mathlib, Lake Comparator, and the con-ron independent checker."
+}
